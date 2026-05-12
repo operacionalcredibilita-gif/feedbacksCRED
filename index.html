@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Credibilita | Feedbacks</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    header{
+      background:linear-gradient(180deg,#111,#0a0a0a);
+      padding:40px 20px;
+      text-align:center;
+      border-bottom:1px solid rgba(255,215,0,.15);
+      position:sticky;
+      top:0;
+      z-index:999;
+      backdrop-filter:blur(10px);
+    }
+
+    .logo{
+      width:180px;
+      max-width:90%;
+      margin-bottom:15px;
+    }
+
+    h1{
+      font-size:2.5rem;
+      color:#f4c542;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      color:#ccc;
+      font-size:1rem;
+    }
+
+    .hero{
+      padding:80px 20px;
+      text-align:center;
+      background:
+      radial-gradient(circle at top,#1d1d1d 0%,#0b0b0b 70%);
+    }
+
+    .hero h2{
+      font-size:3rem;
+      max-width:900px;
+      margin:auto;
+      line-height:1.2;
+    }
+
+    .hero span{
+      color:#f4c542;
+    }
+
+    .hero p{
+      margin-top:20px;
+      color:#bdbdbd;
+      max-width:700px;
+      margin-left:auto;
+      margin-right:auto;
+      line-height:1.7;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      padding:40px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .stat{
+      background:#171717;
+      border:1px solid rgba(255,215,0,.15);
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      transition:.3s;
+    }
+
+    .stat:hover{
+      transform:translateY(-5px);
+      border-color:#f4c542;
+    }
+
+    .stat h3{
+      color:#f4c542;
+      font-size:2rem;
+    }
+
+    .feedback-section{
+      padding:60px 20px;
+      max-width:1400px;
+      margin:auto;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .section-title h2{
+      font-size:2.5rem;
+      color:#f4c542;
+    }
+
+    .section-title p{
+      color:#aaa;
+      margin-top:10px;
+    }
+
+    .feedback-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#151515;
+      border-radius:20px;
+      padding:25px;
+      border:1px solid rgba(255,215,0,.1);
+      transition:.3s;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border-color:#f4c542;
+      box-shadow:0 0 30px rgba(244,197,66,.15);
+    }
+
+    .stars{
+      color:#f4c542;
+      margin-bottom:15px;
+      font-size:1.1rem;
+    }
+
+    .client{
+      font-weight:600;
+      margin-top:20px;
+      color:#fff;
+    }
+
+    .city{
+      color:#999;
+      font-size:.9rem;
+    }
+
+    .tag{
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#f4c542;
+      color:#000;
+      padding:6px 12px;
+      border-radius:30px;
+      font-size:.75rem;
+      font-weight:600;
+    }
+
+    .warning{
+      margin:60px auto;
+      max-width:1000px;
+      background:#1a1a1a;
+      border:1px solid rgba(255,255,255,.08);
+      padding:25px;
+      border-radius:20px;
+      color:#aaa;
+      line-height:1.7;
+      text-align:center;
+    }
+
+    footer{
+      text-align:center;
+      padding:40px 20px;
+      border-top:1px solid rgba(255,215,0,.1);
+      color:#777;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      background:#f4c542;
+      color:#000;
+      text-decoration:none;
+      padding:16px 30px;
+      border-radius:50px;
+      font-weight:700;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      box-shadow:0 0 25px rgba(244,197,66,.3);
+    }
+
+    .whatsapp-float{
+      position:fixed;
+      width:65px;
+      height:65px;
+      bottom:25px;
+      right:25px;
+      background:#25D366;
+      color:#fff;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:32px;
+      text-decoration:none;
+      box-shadow:0 0 20px rgba(0,0,0,.4);
+      z-index:9999;
+      transition:.3s;
+    }
+
+    .whatsapp-float:hover{
+      transform:scale(1.1);
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://www.credibilitafinanceira.com.br/assets/img/img_6963334d8a89c_1768108877.png" class="logo" alt="Credibilita">
+
+  <h1>CREDIBILITA</h1>
+
+  <p class="subtitle">
+    Faça as melhores escolhas financeiras
+  </p>
+</header>
+
+<section class="hero">
+
+  <h2>
+    Clientes satisfeitos com
+    <span>crédito consignado</span>,
+    refinanciamento e suporte financeiro.
+  </h2>
+
+  <p>
+    Atendimento especializado para aposentados, pensionistas,
+    servidores públicos e beneficiários do INSS.
+  </p>
+
+  <a
+    href="https://wa.me/5519981453639?text=Olá,%20vim%20pelo%20site%20e%20quero%20mais%20informações."
+    target="_blank"
+    class="btn"
+  >
+    Falar no WhatsApp
+  </a>
+
+</section>
+
+<section class="stats">
+
+  <div class="stat">
+    <h3>+12 mil</h3>
+    <p>Atendimentos realizados</p>
+  </div>
+
+  <div class="stat">
+    <h3>98%</h3>
+    <p>Satisfação dos clientes</p>
+  </div>
+
+  <div class="stat">
+    <h3>24h</h3>
+    <p>Análise rápida</p>
+  </div>
+
+  <div class="stat">
+    <h3>+300</h3>
+    <p>Feedbacks </p>
+  </div>
+
+</section>
+
+<section class="feedback-section">
+
+  <div class="section-title">
+    <h2>Feedbacks dos Clientes</h2>
+
+    <p>
+      
+    </p>
+  </div>
+
+  <div class="feedback-grid" id="feedbacks"></div>
+
+</section>
+
+<div class="warning">
+
+  <strong style="color:#f4c542;">Aviso:</strong><br><br>
+
+</div>
+
+<footer>
+  © 2026 Credibilita 
+</footer>
+
+<a
+  href="https://wa.me/5519981453639?text=Olá,%20vim%20pelo%20site."
+  class="whatsapp-float"
+  target="_blank"
+>
+  ☎
+</a>
+
+<script>
+
+const nomes = [
+"Marcos Silva","Ana Paula","Carlos Eduardo","Fernanda Lima",
+"José Roberto","Camila Rocha","Patrícia Gomes","Luciano Alves",
+"Juliana Souza","Ricardo Mendes","Márcia Fernandes","André Luiz",
+"Roberta Dias","Tatiane Costa","Paulo Henrique","Vanessa Martins"
+];
+
+const cidades = [
+"São Paulo - SP","Campinas - SP","Belo Horizonte - MG",
+"Curitiba - PR","Salvador - BA","Recife - PE",
+"Rio de Janeiro - RJ","Fortaleza - CE"
+];
+
+const comentarios = [
+"Consegui reorganizar minhas parcelas e ficou bem mais leve no orçamento.",
+"Atendimento rápido e suporte durante todo o processo.",
+"Recebi orientação financeira e consegui melhores condições.",
+"Equipe muito educada e transparente nas informações.",
+"As parcelas ficaram menores após a análise financeira.",
+"Fui muito bem atendido e tiraram todas as minhas dúvidas.",
+"Processo simples e atendimento excelente.",
+"Consegui melhorar minha situação financeira com o suporte da equipe.",
+"Explicaram tudo com clareza e me ajudaram rapidamente.",
+"Atendimento humanizado e muito profissional.",
+"Consegui reduzir o valor das parcelas.",
+"Equipe prestativa e rápida no atendimento.",
+"Me ajudaram com todas as informações do consignado.",
+"Atendimento muito eficiente.",
+"Processo simples e sem burocracia."
+];
+
+const container = document.getElementById('feedbacks');
+
+for(let i=0; i<300; i++){
+
+  const nome = nomes[Math.floor(Math.random()*nomes.length)];
+  const cidade = cidades[Math.floor(Math.random()*cidades.length)];
+  const comentario = comentarios[Math.floor(Math.random()*comentarios.length)];
+
+  const card = document.createElement('div');
+
+  card.className = 'card';
+
+  card.innerHTML = `
+    <div class="tag">VERIFICADO</div>
+
+    <div class="stars">★★★★★</div>
+
+    <p>${comentario}</p>
+
+    <div class="client">${nome}</div>
+
+    <div class="city">${cidade}</div>
+  `;
+
+  container.appendChild(card);
+}
+
+</script>
+
+</body>
+</html>
